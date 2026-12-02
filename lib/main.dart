@@ -6,8 +6,8 @@ void main() async {
   WidgetsFlutterBinding.ensureInitialized();
 
   await Supabase.initialize(
-    url: 'https://ТВОЙ_PROJECT_ID.supabase.co',
-    anonKey: 'ТВОЙ_SUPABASE_ANON_KEY',
+    url: 'https://kkormldhhudatyybddad.supabase.co/rest/v1/',
+    anonKey: 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6Imtrb3JtbGRoaHVkYXR5eWJkZGFkIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTYyMTEwNjUsImV4cCI6MjExMTc4NzA2NX0.Ersx9oeK3RoqEoWnJpRlyKuAXAKdF30zqfgYsA_u6Fg',
   );
 
   runApp(const RecipeBookApp());
